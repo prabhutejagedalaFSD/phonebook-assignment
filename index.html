@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phonebook Application</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">        
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Phonebook</h1>
+        </header>
+
+        <div class="controls">
+            <h1>Add New Contact</h1>
+            <form id="addForm">
+                <div class="controls-row">
+                    <div class="input-group">
+                        <label for="addName">Name</label>
+                        <input type="text" id="addName" placeholder="Enter name" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="addPhone">Phone Number</label>
+                        <input type="tel" id="addPhone" placeholder="Enter phone number" required>
+                    </div>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">Add Contact</button>
+                </div>
+            </form>
+        </div>
+        <div id="contactsList"></div>
+
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
